@@ -62,13 +62,6 @@ Once the repository has been discovered and listed by Marketplace:
 
 Lyrics are requested through Spotify's lyrics service using Spicetify's `CosmosAsync` API. Availability and timing depend on the track and the data Spotify provides. Some tracks include detailed word timing; when only line-level timing is available, the extension estimates the timing of individual words. Word highlighting may therefore not be perfectly synchronized for every track.
 
-## Troubleshooting
-
-- **The star button is missing:** check that the extension is enabled, run `spicetify apply`, and restart Spotify.
-- **Lyrics do not appear:** try another track. Not every track has synchronized lyrics available.
-- **The star button is misplaced:** Spotify may change its player controls or internal element labels, so its position may need an update for that Spotify version.
-
-To inspect errors, open Spotify's developer tools and check the Console for messages beginning with `[Custom Lyrics Player]`.
 
 ## Credits
 
@@ -76,4 +69,4 @@ Created by the owner of this repository. Bug reports and contributions are welco
 
 ## License
 
-No license has been selected yet. Until a license is added, do not assume that others may copy, modify, or redistribute this project.
+This project is fully licensed. Do not copy, modify, or redistribute this project without my permission 
