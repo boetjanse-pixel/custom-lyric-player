@@ -1,0 +1,14 @@
+{
+  "name": "Custom Lyrics Player",
+  "description": "A customizable fullscreen lyrics player for Spotify with karaoke-style word highlighting, smooth lyric transitions, a queue panel and optional Christmas effects.",
+  "preview": "preview.png",
+  "main": "Custom-lyric-player.js",
+  "readme": "README.md",
+  "tags": [
+    "lyrics",
+    "karaoke",
+    "music",
+    "player",
+    "christmas"
+  ]
+}
